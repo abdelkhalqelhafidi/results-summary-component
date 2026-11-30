@@ -1,0 +1,269 @@
+/*  box-sizing all border content inside element */
+* {
+  box-sizing: content-box;
+}
+
+
+body {
+
+  font-size: 18px;
+  background-color: hsl(221, 100%, 96%);
+  height: 110vh;
+
+}
+
+/* i used dsplay grid for layout element inside page 
+   -justify-content : center all element x 
+    align-itemes : center all element y*/
+
+main {
+  width: 100%;
+  height: 90vh;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 350px));
+  justify-content: center;
+}
+
+/* thi siction also i used dislpay flex 
+ - borde redius just bottom in design mobile */
+
+section {
+
+  background-color: hsl(241, 81%, 54%);
+  display: grid;
+  grid-template-columns: 80%;
+  justify-content: center;
+  border-radius: 0px 0px 8px 8px;
+  height: 50vh;
+
+}
+
+/* all elemnet inside in section margin auto 
+ for you contanis elemen one line in page */
+
+h1,
+h2,
+.around,
+p {
+  color: hsla(241, 100%, 89%, 0.7);
+  margin: auto;
+}
+
+/* around from make elemen circle 
+  also i used desplay flex */
+.around {
+  display: flex;
+  flex-direction: column;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  background-color: hsla(224, 30%, 27%, 0.4);
+}
+
+
+
+
+h1 {
+  font-size: 1.2em;
+}
+
+.number {
+  font-size: 2em;
+}
+
+h2,
+.number {
+  color: white;
+}
+
+aside {
+  background-color: hsla(0, 0%, 100%, 0.7);
+}
+
+aside .frist-p {
+  font-size: inherit;
+  color: hsla(241, 72%, 46%, 0.7);
+  margin-left: 46px;
+  margin-top: 20px;
+}
+
+
+/* list make all list take same width and height  and margin-top 
+one defernt averone take background color change on other    */
+
+ul li {
+
+  list-style: none;
+  width: 90%;
+  height: 40px;
+  border-radius: 5px;
+
+  margin-top: 4px;
+}
+
+/* make image take same width and height maggin top */
+ul li img {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+  margin-top: 5px;
+}
+
+
+
+.reaction {
+  background-color: hsla(0, 100%, 67%, 0.4);
+
+
+
+}
+
+
+.memory {
+  background-color: hsla(39, 100%, 56%, 0.1);
+}
+
+.verbal {
+  background-color: hsla(166, 100%, 37%, 0.1);
+}
+
+.visual {
+  background-color: hsla(234, 85%, 45%, 0.1);
+}
+
+.reaction #info p {
+  margin: 0px;
+  color: hsla(0, 100%, 67%, 0.7);
+}
+
+.memory #info p {
+  margin: 0px;
+  color: hsla(39, 100%, 56%, 0.7);
+}
+
+.verbal #info p {
+  margin: 0px;
+  color: hsla(166, 100%, 37%, 0.7);
+}
+
+.visual #info p {
+  margin: 0px;
+  color: hsla(234, 85%, 45%, 0.7);
+}
+
+li {
+  display: flex;
+  flex-direction: row;
+}
+
+
+#info {
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  justify-content: space-between;
+}
+
+#info {
+  margin: auto;
+}
+
+#info div {
+  margin-right: 8px;
+}
+
+#info div span {
+  color: hsla(256, 72%, 46%, 1)
+}
+
+#info div #num {
+  color: hsla(256, 72%, 46%, 0.6);
+}
+
+a {
+  background-color: hsla(224, 30%, 27%, 0.7);
+
+  text-decoration: none;
+  text-align: center;
+  color: white;
+  display: block;
+  margin-top: 30px;
+  margin-left: -40px;
+  padding-top: 10px;
+
+  height: 30px;
+  border-radius: 10px;
+  width: 103%;
+
+
+}
+
+
+/* footer privete by desginer
+also i used desplay flex 
+for contains element */
+.footer {
+
+  width: 350px;
+
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 30px;
+  font-size: 1em;
+  color: rgb(255, 0, 25);
+  margin-top: 40%;
+
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  padding: 10px 0px;
+}
+
+/* media for porvided element bassed on screen */
+
+@media (min-width:500px) and (max-width:1440px) {
+
+  body {
+    background-color: hsla(0%, 0%, 90%, 0.1);
+  }
+
+
+
+
+
+  main {
+
+    display: grid;
+
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    grid-template-columns: repeat(2, minmax(160px, 350px))
+  }
+
+
+  section {
+    border-radius: 8px;
+    height: 60vh;
+    ;
+  }
+
+  aside {
+    height: 60vh;
+    background-color: hsla(0, 0%, 100%, 0.9)
+  }
+
+
+
+}
